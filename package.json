@@ -1,0 +1,12 @@
+{
+  "name": "chgbump-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Sora Sato",
+  "scripts": {
+    "start": "node --experimental-strip-types src/chgbump.ts",
+    "test": "node --experimental-strip-types --test tests/chgbump.test.ts",
+    "check": "node --experimental-strip-types --check src/changelog.ts && node --experimental-strip-types --check src/chgbump.ts && node --experimental-strip-types --check tests/chgbump.test.ts"
+  }
+}
